@@ -1,0 +1,35 @@
+# Build artifacts & compiled binaries (biner final dirilis lewat GitHub Releases)
+/target/
+/dist/
+**/*.rs.bk
+**/*.pdb
+**/*.exe
+**/*.dll
+**/*.so
+**/*.dylib
+
+# Config lokal, kredensial, dan file sensitif / sakral
+.env
+.env.*
+config.json
+*.config.json
+secrets.json
+credentials*.json
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# IDE, OS, dan file sementara
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
