@@ -1,4 +1,4 @@
-# diskclean — Disk Analyzer & Interactive Cleanup CLI (Rust)
+# diskclean - Disk Analyzer & Interactive Cleanup CLI (Rust)
 
 Aplikasi CLI berbasis Rust lintas platform untuk memindai seluruh disk fisik secara paralel dengan *progress bar* persentase langsung, menampilkan daftar file/folder berukuran besar beserta *trash*, *cache*, dan *build artifact* lengkap dengan path-nya, meminta input pemilihan dari pengguna (`1,3,5-8`, `all`, `cache`, atau `--checkbox`), memastikan ulang sebelum eksekusi, menghapus item terpilih dengan *progress bar* persentase, lalu melaporkan sisa penyimpanan disk terbaru.
 
